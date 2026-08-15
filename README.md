@@ -33,17 +33,11 @@ dsh plugin --profile <profile> add ./dsh-client-ui-pet
 - 气泡与动画帧全部来自内置图集（图片以 base64 内联进 bundle，无静态文件路由）。
 - 偏好（显示/隐藏）保存在浏览器 localStorage（`dsh.ui-pet.v1`）。
 
-## 与官方桌宠共存
+## 来源说明
 
-官方 DeepSeek Harness 自带 `ui-pet` 桌宠。本插件使用独立的组合行 id（`q-pet`），
-可与之共存；若只想保留本插件版本，可在 profile 的组合补丁中禁用官方行：
-
-```yaml
-- insert:
-    - id: ui-pet
-      name: '@deepseek-ai/dsh-client-ui-pet'
-      disabled: true
-```
+本插件是**独立开发的第三方插件**，与 DeepSeek Harness 官方仓库无关（官方
+deepseek-harness 仓库中没有桌宠插件）。组合行 id 使用 `q-pet`，不与官方任何
+功能冲突；官方 GUI 上安装本插件不会产生重复桌宠。
 
 ## 工作原理
 
