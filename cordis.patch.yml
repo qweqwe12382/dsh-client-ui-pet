@@ -1,0 +1,4 @@
+- insert:
+    - id: q-pet
+      name: dsh-client-ui-pet
+      disabled: false
