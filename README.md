@@ -42,14 +42,6 @@ dsh plugin --profile <profile> add ./dsh-client-ui-pet
   （`window.__ModuleLoader__.load`），图片与样式全部内联，外部依赖仅
   `react` 与 `@deepseek-ai/dsh-client-runtime/client`（官方 Web 平台模块）。
 
-## 开发
-
-源码位于 `packages/client/ui-pet`（deepseek-harness 仓库），构建：
-
-```bash
-pnpm --filter @deepseek-ai/dsh-client-ui-pet run bundle
-```
-
 ## License
 
 MIT
