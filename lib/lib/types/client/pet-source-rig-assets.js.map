@@ -1,1 +1,0 @@
-{"version":3,"file":"pet-source-rig-assets.js","sourceRoot":"","sources":["../../../src/client/pet-source-rig-assets.ts"],"names":[],"mappings":"AAEA,OAAO,cAAc,MAAM,+CAA+C,CAAA;AAC1E,OAAO,YAAY,MAAM,6CAA6C,CAAA;AAOtE,qEAAqE;AACrE,MAAM,CAAC,MAAM,kBAAkB,GAA6C;IAC1E,KAAK,EAAE,EAAE,SAAS,EAAE,cAAc,EAAE;IACpC,GAAG,EAAE,EAAE,SAAS,EAAE,YAAY,EAAE;CACjC,CAAA"}
