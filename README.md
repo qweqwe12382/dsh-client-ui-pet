@@ -15,13 +15,13 @@ DSH（DeepSeek Harness）Web 界面的 Q 桌宠插件：以单张图集帧动画
 
 ```bash
 # 从 npm 安装
-dsh plugin --profile <profile> add dsh-client-ui-pet
+dsh plugin --profile web add dsh-client-ui-pet
 
 # 或从 GitHub 安装
-dsh plugin --profile <profile> add github:qweqwe12382/dsh-client-ui-pet
+dsh plugin --profile web add github:qweqwe12382/dsh-client-ui-pet
 
 # 或本地目录安装
-dsh plugin --profile <profile> add ./dsh-client-ui-pet
+dsh plugin --profile web add ./dsh-client-ui-pet
 ```
 
 安装后重启 DSH（或等待组合热加载），刷新 Web 页面，右下角出现 Q 桌宠。
