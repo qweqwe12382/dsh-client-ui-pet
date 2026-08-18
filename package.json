@@ -1,7 +1,7 @@
 {
   "name": "dsh-client-ui-pet",
   "description": "Q pet desktop companion overlay for DeepSeek Harness web GUI",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "type": "module",
   "main": "./lib/index.js",
   "types": "./lib/types/index.d.ts",
@@ -20,7 +20,8 @@
     "lib",
     "cordis.patch.yml",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "assets"
   ],
   "dsh": {
     "bundle": {

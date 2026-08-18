@@ -1,5 +1,9 @@
 # dsh-client-ui-pet
 
+<p align="center">
+  <img src="assets/pet.png" width="190" alt="Q 桌宠效果图" />
+</p>
+
 DSH（DeepSeek Harness）Web 界面的 Q 桌宠插件：以单张图集帧动画渲染一个 Q 版角色，
 跟随当前会话的活动状态（思考 / 阅读 / 编辑 / 工作中 / 回复 / 完成 / 出错）自动切换
 表情与动作，并轮换显示对应阶段的对话气泡文案。
@@ -28,10 +32,10 @@ dsh plugin --profile web add ./dsh-client-ui-pet
 
 ## 使用
 
-- 桌宠跟随会话活动自动变化：空闲时 resting，思考/阅读/编辑/工作时对应状态动画，
+- 桌宠跟随会话活动自动变化：空闲时 resting，思考 / 阅读 / 编辑 / 工作时对应状态动画，
   任务完成庆祝，出错沮丧；每个状态轮换多句对话气泡。
 - 气泡与动画帧全部来自内置图集（图片以 base64 内联进 bundle，无静态文件路由）。
-- 偏好（显示/隐藏）保存在浏览器 localStorage（`dsh.ui-pet.v1`）。
+- 偏好（显示 / 隐藏）保存在浏览器 localStorage（`dsh.ui-pet.v1`）。
 
 ## 工作原理
 
